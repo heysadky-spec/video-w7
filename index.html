@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome</title>
+  <style>
+    body,html{
+      margin:0;
+      padding:0;
+      height:100%;
+      font-family:sans-serif;
+    }
+    .hero{
+      height:100vh;
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      background-image:url('https://imagecdn.live/images/webp/c90daa17-a796-4a1e-9fe3-007ab4a4f87f.webp');
+      background-size:cover;
+      background-position:center;
+      cursor:pointer;
+      position:relative;
+    }
+    .overlay{
+      position:absolute;
+      inset:0;
+      background:rgba(0,0,0,0.4);
+    }
+    .content{
+      position:relative;
+      z-index:2;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+    h1{
+      font-size:2rem;
+      margin-bottom:10px;
+    }
+    p{
